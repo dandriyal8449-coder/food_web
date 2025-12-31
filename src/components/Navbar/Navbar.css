@@ -1,0 +1,138 @@
+.navbar{
+    padding: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    background-color: #ffffffc7;
+    z-index: 1;
+}
+
+.navbar .logo{
+    width: 150px;
+}
+
+.navbar-menu{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: #49557e;
+}
+
+.navbar li{
+    cursor: pointer;
+}
+
+.navbar-right{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+
+.navbar button{
+    background: transparent;
+    font-size: 16px;
+    color: #49557e;
+    border: 1px solid tomato;
+    padding: 10px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navbar button:hover{
+    background-color: #fff4f2;
+}
+
+.navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49557e;
+}
+
+.navbar-search-icon{
+    position: relative;
+}
+
+.navbar-search-icon .dot{
+    position: absolute;
+    min-height: 10px;
+    min-width: 10px;
+    background-color: tomato;
+    border-radius: 5px;
+    top: -8px;
+    right: -8px;
+}
+
+.menu-icon{
+    color: #49557e;
+    font-size: 24px;
+    display: none;
+}
+
+.mobile-menu{
+    display: none;
+}
+
+@media (max-width:1050px) {
+    .navbar-menu{
+        display: none;
+    }
+
+    .menu-icon{
+        display: flex;
+        z-index: 1;
+    }
+
+    .navbar-right{
+        gap: 30px;
+    }
+
+    .mobile-menu{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        padding-top: 50px;
+        gap: 30px;
+        padding-left: 20px;
+        top: 0;
+        right: 0;
+        width: 50vw;
+        height: 100vh;
+        transition: 0.4s;
+        background-color: #fff;
+        color: #49557e;
+    }
+
+    .mobile-menu{
+        list-style: none;
+    }
+
+}
+
+@media (max-width:750px) {
+    .navbar .logo{
+        width: 120px;
+    }
+
+    .navbar-right{
+        gap: 10px;
+    }
+
+    .navbar button{
+        padding: 5px 15px;
+    }
+
+    .sarch-icon{
+    width: 20px;
+    font-size: 30px;
+    }
+
+    .card-icon{
+        width: 20px;
+        font-size: 30px;
+    }
+
+}
